@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Загрузчик контента</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Загрузчик контента</h1>
+      <p class="subtitle">Введите в поиск например python, javascript, html</p>
+    </header>
+
+    <section class="search-section">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Ключевое слово..." />
+        <button id="searchBtn">Поиск</button>
+      </div>
+      <div id="searchStatus" class="status-message"></div>
+    </section>
+
+    <section id="resultsSection" class="results-section" style="display: none;">
+      <h2>Найденные URL</h2>
+      <div id="resultsList" class="results-list"></div>
+      <div id="downloadStatus" class="status-message"></div>
+    </section>
+
+    <section id="progressSection" class="progress-section" style="display: none;">
+      <h2>Скачивание</h2>
+      <div class="progress-container">
+        <div class="progress-bar">
+          <div id="progressFill" class="progress-fill" style="width: 0%;"></div>
+        </div>
+        <div id="progressText" class="progress-text">0% (0 байтов из 0 байтов)</div>
+      </div>
+    </section>
+
+    <section class="saved-section">
+      <h2>Загруженный контент (офлайн)</h2>
+      <div id="savedList" class="saved-list">
+        <p class="empty-message">Нет сохраненного контента</p>
+      </div>
+    </section>
+
+    <section id="viewerSection" class="viewer-section" style="display: none;">
+      <h2>Просмотр контента</h2>
+      <div id="contentViewer" class="content-viewer"></div>
+      <button id="closeViewerBtn" class="close-btn">Закрыть</button>
+    </section>
+
+    <div id="errorToast" class="error-toast" style="display: none;">
+      <span id="errorMessage">Ошибка</span>
+      <button id="closeErrorBtn" class="close-btn-small">x</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

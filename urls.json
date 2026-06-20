@@ -1,0 +1,27 @@
+{
+  "javascript": [
+    "https://raw.githubusercontent.com/denysdovhan/wtfjs/master/README.md",
+    "https://raw.githubusercontent.com/getify/You-Dont-Know-JS/master/README.md"
+  ],
+  "react": [
+    "https://raw.githubusercontent.com/facebook/react/main/README.md",
+    "https://raw.githubusercontent.com/reactjs/reactjs.org/main/README.md"
+  ],
+  "nodejs": [
+    "https://raw.githubusercontent.com/nodejs/node/main/README.md",
+    "https://raw.githubusercontent.com/nodejs/help/main/README.md"
+  ],
+  "html": [
+    "https://raw.githubusercontent.com/whatwg/html/main/README.md"
+  ],
+  "css": [
+    "https://raw.githubusercontent.com/w3c/csswg-drafts/main/README.md"
+  ],
+  "python": [
+    "https://raw.githubusercontent.com/python/cpython/main/README.rst",
+    "https://raw.githubusercontent.com/trekhleb/learn-python/master/README.md"
+  ],
+  "docker": [
+    "https://raw.githubusercontent.com/docker-library/docs/master/README.md"
+  ]
+}
